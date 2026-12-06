@@ -66,7 +66,7 @@ dev = [
   "mypy>=1.15,<2",
   "bandit>=1.8,<2",
   "pip-audit>=2.8,<3",
-  "pip-licenses>=5,<6",
+  "pip-licenses>=5,<7",
 ]
 
 [project.scripts]
